@@ -15,5 +15,3 @@ android.ndk = 27c
 android.accept_sdk_license = True
 android.archs = arm64-v8a, armeabi-v7a
 p4a.bootstrap = sdl2
-android.skip_update = True
-android.sdk_path = /usr/local/lib/android/sdk
